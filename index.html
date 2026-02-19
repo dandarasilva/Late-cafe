@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="src/styles/styles.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <title>Late Cafe</title>
+</head>
+<body>
+    <header>
+        <nav id="navbar">
+            <img src="src/images/logo principal.png" id="nav_logo"></i> 
+
+            <ul id="nav_list">
+                <li class="nav-item active">
+                    <a href="#home">Início</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#menu">Cardápio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#testimonials">Avaliações</a>
+                </li>
+            </ul>
+
+            <button class="btn-default">
+                Peça aqui
+            </button>
+
+            <button id="mobile_btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+
+        <div id="mobile_menu">
+            <ul id="mobile_nav_list">
+                <li class="nav-item">
+                    <a href="#home">Início</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#menu">Cardápio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#testimonials">Avaliações</a>
+                </li>
+            </ul>
+
+            <button class="btn-default">
+                Peça aqui
+            </button>
+       </div>
+    </header>
+
+    <main id="content">
+        <section id="home">
+            <div id="shape"></div>
+            <div id="cta">
+                <h1 class="title">
+                    Café bom pra 
+                    <span>cachorro!</span>
+                </h1>
+
+                <p class="description">
+                    Um café fiel ao sabor, do primeiro ao último gole.
+                </p>
+
+                <div id="cta_buttons">
+                    <a href="#" class="btn-default">
+                        Ver cardápio
+                    </a>
+
+                    <a  href="tel:+1191234-5678" id="phone_button">
+                        <button class="btn-default">
+                            <i class="fa-solid fa-phone"></i>
+                        </button>
+                        (11) 91234-5678
+                    </a>
+                </div>
+
+                <div class="social-media-buttons">
+                    <a href=""> 
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+
+                    <a href=""> 
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href=""> 
+                        <i class="fa-brands fa-facebook"></i>    
+                    </a>
+                </div>
+            </div>
+
+            <div id="banner">
+                <img src="src/images/fundo.png" alt="imagem de fundo">
+
+            <div class="shape"></div>
+
+            </div>
+        </section>
+
+        <section id="menu">
+            <h2 class="section-title">Cardápio</h2>
+            <h3 class="section-subtitle">Nossos pratos especiais</h3>
+
+            <div id="dishes">
+
+                <!--Prato 1-->
+                <div class="dish">
+                    <div class="dish-heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>            
+
+                        <img src="src\images\dish1.png" class="dish-image" alt="">
+
+                        <h3 class="dish-title">Pão Doguinho</h3>
+
+                        <span class="dish-description">
+                            Pão artesanal em formato de cachorrinho, macio por dentro e levemente dourado por fora. Tão fofo quanto delicioso que dá até dó de comer (mas a gente come).
+                        </span>
+
+                        <div class="dish-rate">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span>(296+)</span>
+                        </div>
+
+                        <div class="dish-price">
+                            <h4>R$10,90</h4>
+                            <button class="btn-default">
+                                <i class="fa-solid fa-basket-shopping"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                <!--Prato 2-->
+                <div class="dish">
+                    <div class="dish-heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>        
+
+                        <img src="src\images\dish2.png" class="dish-image" alt="">
+
+                        <h3 class="dish-title">Late Love</h3>
+
+                        <span class="dish-description">
+                            Café cremoso com latte art em formato de coração, feito com grãos selecionados e leite vaporizado na medida certa. Um carinho em forma de café.
+                        </span>
+
+                        <div class="dish-rate">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span>(512+)</span>
+                        </div>
+
+                        <div class="dish-price">
+                            <h4>R$7,90</h4>
+                            <button class="btn-default">
+                                <i class="fa-solid fa-basket-shopping"></i>
+                            </button>
+                        </div>
+                    </div>
+
+
+                <!--Prato 3-->
+                <div class="dish">
+                    <div class="dish-heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                        <img src="src\images\dish3.png" class="dish-image" alt="">
+
+                        <h3 class="dish-title">
+                            Patinha Doce
+                        </h3>
+
+                        <span class="dish-description">
+                            Biscoito amanteigado em formato de patinha, coberto com chocolate. Crocante, delicado e perfeito pra acompanhar o seu café favorito.
+                        </span>
+
+                        <div class="dish-rate">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span>(314+)</span>
+                        </div>
+
+                        <div class="dish-price">
+                            <h4>R$10,90</h4>
+                            <button class="btn-default">
+                                <i class="fa-solid fa-basket-shopping"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials">
+            <img src="src/images/lilthchefe.png" id="testimonial_chef"  alt="">
+
+            <div id="testimonials_content">
+                <h2 class="section-title">
+                    Avaliações
+                </h2>
+                <h3 class="section-subtitle">
+                    O que os clientes falam sobre nós
+                </h3>
+
+                <div id="feedbacks">
+                    <div class="feedback">
+                        <!--Pessoa 1-->
+                        <img src="src\images\pessoa1.png" class=feedback-avatar alt="">
+
+                        <div class="feedback-content">
+                            <p>
+                                Rômulo A.
+                            <span>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </span>
+                            </p>
+
+                            <p>
+                                “Lugar incrível para quem ama café e animais. Fui com minha cachorrinha e fomos super bem recebidos. Atendimento excelente, cardápio muito bem pensado e um clima leve que dá vontade de ficar horas. Recomendo demais!”
+                            </p>
+                        </div>
+                    </div>
+
+                            <!--Pessoa 2-->
+                            <div class="feedback">
+                            <img src="src\images\pessoa2.png" class=feedback-avatar alt="">
+    
+                        <div class="feedback-content">
+                            <p>
+                                Dandara P.
+                            <span>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </span>
+                            </p>
+
+                            <p>
+                                “Simplesmente apaixonada pelo Late Café! O ambiente é super aconchegante, o café é delicioso e o melhor de tudo é poder aproveitar tudo isso ao lado do meu pet. Dá pra sentir o cuidado em cada detalhe. Com certeza virou meu cantinho favorito.”
+                            </p>
+                        </div>
+                    </div>
+                            
+                            <div class="feedback">
+                            <img src="src\images\pessoa3.png" class=feedback-avatar alt="">
+    
+                        <div class="feedback-content">
+                            <p>
+                                Mariana S.
+                            <span>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </span>
+                        </p>
+
+                            <p>
+                                “O Late Café é aquele tipo de lugar que faz a gente se sentir em casa. Além do café maravilhoso, o espaço petfriendly é impecável. Meu pet ficou super à vontade e eu também. Já indiquei para vários amigos!”
+                            </p>
+                        </div>
+                    </div>
+                </div>   
+
+                    <button class="btn-default">
+                        Ver mais avaliações
+                    </button>
+                </div>
+        </section>
+    </main>
+
+    <footer>
+        <img src="src/images/wave.svg" alt="">
+        
+        <div id="footer_items">
+            <span id="copyright">
+                &copy 2026 Dandara Silva
+            </span>
+
+            <div class="social-media-buttons">
+                <a href="">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+
+                <a href="">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="src/javascript/script.js"></script>
+</body>
+</html>
